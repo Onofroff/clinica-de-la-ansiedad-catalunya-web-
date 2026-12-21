@@ -43,6 +43,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             <Navbar />
             <main>
                 <Hero />
+                <InlineBookingCTA ctaLocation="home-tras-hero" />
                 <CredentialsBanner />
                 <ProblemSection />
                 <ApproachSection />

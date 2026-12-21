@@ -1,13 +1,13 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { Calendar, MessageCircle } from 'lucide-react';
-import { bookingUrl, whatsappUrl } from '@/lib/constants';
+import { CalendarCheck, MessageCircle } from 'lucide-react';
+import { freeInterviewUrl, whatsappUrl } from '@/lib/constants';
 import { useCookieBannerOpen } from '@/lib/useCookieBanner';
 import { useLocale } from 'next-intl';
 
-const WA_URL_ES = whatsappUrl('Hola, me gustaría solicitar una valoración.');
-const WA_URL_CA = whatsappUrl("Hola, m'agradaria sol·licitar una valoració.");
+const WA_URL_ES = whatsappUrl('Hola, me gustaría pedir la entrevista online gratuita de 15 minutos.');
+const WA_URL_CA = whatsappUrl("Hola, m'agradaria demanar l'entrevista en línia gratuïta de 15 minuts.");
 
 export default function StickyBookingButton() {
     const [isVisible, setIsVisible] = useState(false);
@@ -46,16 +46,16 @@ export default function StickyBookingButton() {
                 WhatsApp
             </a>
 
-            {/* Reserva — acción principal, mismo destino en todo el sitio */}
+            {/* Entrevista gratuita de 15 min (Setmore, 0 €): acción principal en todo el sitio */}
             <a
-                href={bookingUrl('sticky')}
+                href={freeInterviewUrl('sticky')}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2.5 bg-navy text-white font-bold rounded-full pl-4 pr-5 py-4 shadow-[0_10px_40px_-10px_rgba(44,110,138,0.6)] hover:shadow-[0_14px_50px_-10px_rgba(44,110,138,0.8)] hover:bg-navy/90 hover:scale-105 active:scale-[0.98] transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-navy/30 text-sm uppercase tracking-wider"
-                aria-label={ca ? "Reservar cita" : "Reservar cita"}
+                className="flex items-center gap-2.5 bg-gold text-white font-bold rounded-full pl-5 pr-6 py-4 shadow-[0_10px_40px_-10px_rgba(0,0,0,0.45)] hover:bg-gold-light hover:scale-105 active:scale-[0.98] transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-gold/30 text-sm md:text-base uppercase tracking-wider"
+                aria-label={ca ? "Entrevista gratuïta de 15 minuts" : "Entrevista gratuita de 15 minutos"}
             >
-                <Calendar className="w-5 h-5 text-gold-light" />
-                Reservar cita
+                <CalendarCheck className="w-5 h-5" />
+                {ca ? '15 min gratis' : '15 min gratis'}
             </a>
         </div>
     );

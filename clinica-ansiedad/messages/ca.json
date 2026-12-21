@@ -21,8 +21,8 @@
     "approach": "Enfocament",
     "blog": "Blog",
     "contact": "Contacte",
-    "cta": "Cita",
-    "mobile_cta": "Sol·licitar Valoració"
+    "cta": "15 min gratis",
+    "mobile_cta": "Entrevista gratuïta de 15 min"
   },
   "hero": {
     "eyebrow_1": "Psicoanalista per a l'ansietat",
@@ -36,7 +36,8 @@
     "years_label": "Anys de Trajectòria",
     "quote": "\"El símptoma és només el missatger continu. El nostre treball és desxifrar el missatge.\"",
     "role": "Psicoanalista",
-    "cta_note": "Per videotrucada de WhatsApp, sense cost ni compromís: ens expliques per sobre què et passa i veiem si et podem ajudar.",
+    "cta_note": "Tries dia i hora sense pagar res i et truco per videotrucada de WhatsApp: m’expliques per sobre què et passa i veiem si et puc ajudar.",
+    "cta_whatsapp": "Prefereixes escriure per WhatsApp?",
     "cta_method": "Veure el nostre mètode",
     "wa_message": "Hola, m'agradaria demanar l'entrevista en línia gratuïta de 15 minuts.",
     "reviews_label": "{count} ressenyes a Google",

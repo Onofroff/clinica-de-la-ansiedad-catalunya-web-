@@ -1,11 +1,11 @@
 "use client";
 import { motion, type Variants } from "framer-motion";
 import { Button } from "@heroui/react";
-import { Star, ArrowRight, ShieldCheck, Clock, MessageCircle } from "lucide-react";
+import { Star, ArrowRight, ShieldCheck, Clock, CalendarCheck } from "lucide-react";
 import Image from "next/image";
 import { Link } from "@/i18n/routing";
 import { useTranslations } from "next-intl";
-import { bookingUrl, whatsappUrl, GOOGLE_REVIEWS } from "@/lib/constants";
+import { bookingUrl, whatsappUrl, freeInterviewUrl, GOOGLE_REVIEWS } from "@/lib/constants";
 
 const fadeUpVariant: Variants = {
     hidden: { opacity: 0, y: 30 },
@@ -74,7 +74,9 @@ export default function Hero() {
                         })}
                     </motion.p>
 
-                    {/* Jerarquía de CTAs: primero el canal sin coste (WhatsApp), después la
+                    {/* 21/12/2026: el primario reserva la entrevista gratuita en Setmore (0 €, sin
+                        pago previo); WhatsApp queda como enlace en la nota. Antes:
+                        Jerarquía de CTAs: primero el canal sin coste (WhatsApp), después la
                         reserva con el precio a la vista. Antes el primario prometía una
                         "valoración sin compromiso" y llevaba directo a una pasarela de
                         pago de 75 €, que es la fuga de conversión más grande de la home. */}
@@ -84,12 +86,12 @@ export default function Hero() {
                     >
                         <Button
                             as="a"
-                            href={whatsappUrl(t('wa_message'))}
+                            href={freeInterviewUrl('hero-home')}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="w-full sm:w-auto bg-navy hover:bg-navy/95 text-white font-semibold px-9 py-7 rounded-xl text-base shadow-2xl shadow-navy/20 transition-all duration-300 group"
+                            className="w-full sm:w-auto bg-gold hover:bg-gold-light text-white font-bold px-10 py-8 rounded-xl text-lg shadow-2xl shadow-gold/30 transition-all duration-300 group"
                         >
-                            <MessageCircle className="mr-2 w-5 h-5 shrink-0" />
+                            <CalendarCheck className="mr-2 w-6 h-6 shrink-0" />
                             {t('cta_main')}
                             <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
                         </Button>
@@ -106,6 +108,9 @@ export default function Hero() {
 
                     <motion.p variants={fadeUpVariant} className="text-navy/50 text-sm mb-12">
                         {t('cta_note')}{' '}
+                        <a href={whatsappUrl(t('wa_message'))} target="_blank" rel="noopener noreferrer" className="text-navy/70 underline underline-offset-2 hover:text-gold transition-colors">
+                            {t('cta_whatsapp')}
+                        </a>{' · '}
                         <Link href="/enfoque" className="text-navy/70 underline underline-offset-2 hover:text-gold transition-colors">
                             {t('cta_method')}
                         </Link>

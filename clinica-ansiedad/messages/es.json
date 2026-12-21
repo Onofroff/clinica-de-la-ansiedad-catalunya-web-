@@ -21,8 +21,8 @@
     "approach": "Enfoque",
     "blog": "Blog",
     "contact": "Contacto",
-    "cta": "Cita",
-    "mobile_cta": "Solicitar Valoración"
+    "cta": "15 min gratis",
+    "mobile_cta": "Entrevista gratuita de 15 min"
   },
   "hero": {
     "eyebrow_1": "Psicoanalista para la ansiedad",
@@ -36,7 +36,8 @@
     "years_label": "Años de Trayectoria",
     "quote": "\"El síntoma es solo el mensajero continuo. Nuestro trabajo es descifrar el mensaje.\"",
     "role": "Psicoanalista",
-    "cta_note": "Por videollamada de WhatsApp, sin coste ni compromiso: nos cuentas por encima qué te pasa y vemos si podemos ayudarte.",
+    "cta_note": "Eliges día y hora sin pagar nada y te llamo por videollamada de WhatsApp: me cuentas por encima qué te pasa y vemos si puedo ayudarte.",
+    "cta_whatsapp": "¿Prefieres escribir por WhatsApp?",
     "cta_method": "Ver nuestro método",
     "wa_message": "Hola, me gustaría pedir la entrevista online gratuita de 15 minutos.",
     "reviews_label": "{count} reseñas en Google",

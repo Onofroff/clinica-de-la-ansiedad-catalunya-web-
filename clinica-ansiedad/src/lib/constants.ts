@@ -8,6 +8,12 @@ const BOOKING_PATH = '/joan';
 export const bookingUrl = (ctaLocation: string) =>
   `${SETMORE_BASE}${BOOKING_PATH}?utm_source=web&utm_medium=cta&utm_content=${ctaLocation}`;
 
+// Entrevista gratuita de 15 min (servicio de 0 € en Setmore, sin pago previo).
+// Desde el 21/12/2026 es la puerta de entrada principal de toda la web.
+const FREE_INTERVIEW_PATH = '/services/71ae0468-6a1e-4ec0-824a-1a4960bf9827';
+export const freeInterviewUrl = (ctaLocation: string) =>
+  `${SETMORE_BASE}${FREE_INTERVIEW_PATH}?utm_source=web&utm_medium=cta&utm_content=${ctaLocation}`;
+
 // Compat: enlace genérico usado por páginas que aún no atribuyen ubicación.
 export const BOOKING_URL = bookingUrl('general');
 

@@ -16,7 +16,7 @@ import {
     DropdownItem
 } from "@heroui/react";
 import { ChevronDown, Phone, Menu, X, Globe } from "lucide-react";
-import { bookingUrl } from "@/lib/constants";
+import { freeInterviewUrl } from "@/lib/constants";
 
 export default function Navbar({ theme = "light" }: { theme?: "light" | "dark" }) {
     const t = useTranslations('navbar');
@@ -186,10 +186,10 @@ export default function Navbar({ theme = "light" }: { theme?: "light" | "dark" }
                 <NavbarItem>
                     <Button
                         as="a"
-                        href={bookingUrl('navbar')}
+                        href={freeInterviewUrl('navbar')}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className={`font-bold rounded-lg sm:rounded-xl px-3 sm:px-6 md:px-8 py-4 sm:py-5 md:py-6 shadow-lg transition-all text-[10px] sm:text-xs md:text-xs uppercase tracking-wider md:tracking-widest ${onDark ? "bg-white text-navy hover:bg-white/90 shadow-black/20" : "bg-navy text-white hover:bg-navy/90 shadow-navy/10"}`}
+                        className={`font-bold rounded-lg sm:rounded-xl px-3 sm:px-6 md:px-8 py-4 sm:py-5 md:py-6 shadow-lg transition-all text-[10px] sm:text-xs md:text-xs uppercase tracking-wider md:tracking-widest bg-gold text-white hover:bg-gold-light shadow-gold/30`}
                     >
                         {t('cta')}
                     </Button>
@@ -245,10 +245,10 @@ export default function Navbar({ theme = "light" }: { theme?: "light" | "dark" }
                 <NavbarMenuItem className="mt-8">
                     <Button
                         as="a"
-                        href={bookingUrl('navbar-mobile')}
+                        href={freeInterviewUrl('navbar-mobile')}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="w-full bg-navy text-white font-bold rounded-2xl py-6 sm:py-8 text-base sm:text-lg"
+                        className="w-full bg-gold text-white font-bold rounded-2xl py-6 sm:py-8 text-base sm:text-lg"
                         onClick={() => setIsMenuOpen(false)}
                     >
                         {t('mobile_cta')}
