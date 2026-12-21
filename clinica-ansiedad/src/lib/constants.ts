@@ -26,10 +26,10 @@ export const whatsappUrl = (message: string) =>
 
 // Ficha de Google (Clínica de la Ansiedad Catalunya, Canet de Mar).
 // Fuente única: la web mostraba 130+, el schema 4,9/156 y ninguno coincidía con
-// la ficha. Al actualizar, cambiar solo aquí. Comprobado el 13/09/2026: 5,0 (158).
+// la ficha. Al actualizar, cambiar solo aquí. Comprobado el 21/12/2026: 5,0 (165).
 export const GOOGLE_REVIEWS = {
   rating: '5,0',
-  count: 159,
+  count: 165,
   // Enlace oficial a la ficha de Google Maps, facilitado por la clínica (27/10/2026).
   url: 'https://maps.app.goo.gl/ShS87qdy9zPTKJL4A',
 } as const;
