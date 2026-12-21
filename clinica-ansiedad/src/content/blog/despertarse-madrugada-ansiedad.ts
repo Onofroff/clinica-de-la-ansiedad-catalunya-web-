@@ -45,6 +45,8 @@ Si te despiertas con el corazón disparado, falta de aire o miedo intenso, puede
 5. **Deja el móvil fuera de la habitación.** La luz, las noticias y las redes activan justo lo contrario de lo que necesitas.
 6. **Si un pensamiento no se va, apúntalo.** Tener una libreta en la mesita permite sacar la preocupación de la cabeza y dejarla para el día.
 
+> **¿Te despiertas así varias noches por semana?** Puedes reservar una **entrevista gratuita de 15 minutos** por videollamada de WhatsApp: me cuentas por encima qué te pasa y vemos si puedo ayudarte. Sin pagar nada y sin compromiso. [**Reservar mis 15 min gratis →**](https://clinicadelaansiedad.setmore.com/services/71ae0468-6a1e-4ec0-824a-1a4960bf9827?utm_source=web&utm_medium=cta&utm_content=blog-medio-despertar-madrugada)
+
 ## Lo que ayuda durante el día
 
 - **Horarios regulares** para acostarte y levantarte, también el fin de semana.
@@ -130,6 +132,8 @@ Si et despertes amb el cor disparat, falta d'aire o por intensa, pot ser un atac
 4. **Si passen uns 20 minuts i continues desvetllat, aixeca't.** Ves a una altra habitació amb llum tènue i fes alguna cosa tranquil·la i avorrida fins que torni la son. El llit s'ha d'associar a dormir, no a donar voltes.
 5. **Deixa el mòbil fora de l'habitació.** La llum, les notícies i les xarxes activen just el contrari del que necessites.
 6. **Si un pensament no se'n va, apunta'l.** Tenir una llibreta a la tauleta permet treure la preocupació del cap i deixar-la per al dia.
+
+> **Et despertes així diverses nits per setmana?** Pots reservar una **entrevista gratuïta de 15 minuts** per videotrucada de WhatsApp: m'expliques per sobre què et passa i veiem si et puc ajudar. Sense pagar res i sense compromís. [**Reservar els meus 15 min gratis →**](https://clinicadelaansiedad.setmore.com/services/71ae0468-6a1e-4ec0-824a-1a4960bf9827?utm_source=web&utm_medium=cta&utm_content=blog-medio-despertar-madrugada)
 
 ## El que ajuda durant el dia
 

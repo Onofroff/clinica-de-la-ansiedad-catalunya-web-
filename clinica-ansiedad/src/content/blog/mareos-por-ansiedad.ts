@@ -47,6 +47,8 @@ Por eso se forma un círculo: el mareo asusta, el susto aumenta la ansiedad y la
 
 Pide valoración médica si el mareo es **nuevo, intenso o persistente**, si notas que **todo gira** (vértigo), si hay **pérdida de conocimiento**, dolor de cabeza fuerte, dificultad para hablar, debilidad en un lado del cuerpo o pérdida de audición. En estos casos, o si tienes dudas, **llama al 112**. Descartar otras causas no es exagerar: es el primer paso.
 
+> **¿Los mareos se repiten aunque el médico no encuentre nada?** Puedes reservar una **entrevista gratuita de 15 minutos** por videollamada de WhatsApp: me cuentas por encima qué te pasa y vemos si puedo ayudarte. Sin pagar nada y sin compromiso. [**Reservar mis 15 min gratis →**](https://clinicadelaansiedad.setmore.com/services/71ae0468-6a1e-4ec0-824a-1a4960bf9827?utm_source=web&utm_medium=cta&utm_content=blog-medio-mareos)
+
 ## Qué hacer cuando aparece el mareo
 
 - **Siéntate o apóyate** y alarga la espiración durante unos minutos.
@@ -125,6 +127,8 @@ Per això es forma un cercle: el mareig espanta, l'ensurt augmenta l'ansietat i 
 ## Quan consultar el metge
 
 Demana valoració mèdica si el mareig és **nou, intens o persistent**, si notes que **tot gira** (vertigen), si hi ha **pèrdua de coneixement**, mal de cap fort, dificultat per parlar, debilitat en un costat del cos o pèrdua d'audició. En aquests casos, o si tens dubtes, **truca al 112**. Descartar altres causes no és exagerar: és el primer pas.
+
+> **Els marejos es repeteixen encara que el metge no hi trobi res?** Pots reservar una **entrevista gratuïta de 15 minuts** per videotrucada de WhatsApp: m'expliques per sobre què et passa i veiem si et puc ajudar. Sense pagar res i sense compromís. [**Reservar els meus 15 min gratis →**](https://clinicadelaansiedad.setmore.com/services/71ae0468-6a1e-4ec0-824a-1a4960bf9827?utm_source=web&utm_medium=cta&utm_content=blog-medio-mareos)
 
 ## Què fer quan apareix el mareig
 

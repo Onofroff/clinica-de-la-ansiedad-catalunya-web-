@@ -66,6 +66,8 @@ Que el corazón esté sano no significa que el dolor sea inventado. El dolor es 
 
 A esto se suma un círculo que se alimenta solo: el dolor genera miedo, el miedo aumenta la tensión y la vigilancia, y la tensión produce más dolor. Romper ese círculo es uno de los primeros objetivos del tratamiento.
 
+> **¿El médico ya ha descartado un problema de corazón y el dolor vuelve?** Puedes reservar una **entrevista gratuita de 15 minutos** por videollamada de WhatsApp: me cuentas por encima qué te pasa y vemos si puedo ayudarte. Sin pagar nada y sin compromiso. [**Reservar mis 15 min gratis →**](https://clinicadelaansiedad.setmore.com/services/71ae0468-6a1e-4ec0-824a-1a4960bf9827?utm_source=web&utm_medium=cta&utm_content=blog-medio-dolor-pecho)
+
 ## Qué hacer en el momento
 
 1. **Si tienes dudas, llama al 112.** Es mejor una llamada de más que una de menos.
@@ -171,6 +173,8 @@ Moltes persones arriben a la consulta després de diverses visites a urgències,
 Que el cor estigui sa no vol dir que el dolor sigui inventat. El dolor és real; el que canvia és l'origen. I aquest origen no sol ser al pit, sinó en el que la persona està vivint: una sobrecàrrega que no es pot dir, un conflicte que s'evita, una pèrdua que no s'ha pogut elaborar. El cos acaba expressant allò que encara no troba paraules. Ho explico amb més detall a [causes de l'ansietat](/ca/blog/causas-de-la-ansiedad).
 
 A això s'hi afegeix un cercle que s'alimenta sol: el dolor genera por, la por augmenta la tensió i la vigilància, i la tensió produeix més dolor. Trencar aquest cercle és un dels primers objectius del tractament.
+
+> **El metge ja ha descartat un problema de cor i el dolor torna?** Pots reservar una **entrevista gratuïta de 15 minuts** per videotrucada de WhatsApp: m'expliques per sobre què et passa i veiem si et puc ajudar. Sense pagar res i sense compromís. [**Reservar els meus 15 min gratis →**](https://clinicadelaansiedad.setmore.com/services/71ae0468-6a1e-4ec0-824a-1a4960bf9827?utm_source=web&utm_medium=cta&utm_content=blog-medio-dolor-pecho)
 
 ## Què fer en el moment
 
