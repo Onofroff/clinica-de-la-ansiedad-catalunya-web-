@@ -47,10 +47,10 @@ export default function InlineBookingCTA({ ctaLocation }: { ctaLocation: string 
                 className="max-w-5xl mx-auto bg-navy text-white rounded-[2.5rem] shadow-[0_20px_60px_-30px_rgba(22,78,99,0.6)] p-8 sm:p-10 lg:p-14 flex flex-col lg:flex-row lg:items-center gap-8"
             >
                 <div className="flex-1 min-w-0">
-                    <span className="inline-block bg-gold/20 text-gold-light text-[11px] font-bold tracking-[0.2em] uppercase rounded-full px-4 py-1.5 mb-4">
+                    <span className="inline-block bg-white/15 text-white text-[11px] font-bold tracking-[0.2em] uppercase rounded-full px-4 py-1.5 mb-4">
                         {t.eyebrow}
                     </span>
-                    <h2 className="font-serif text-3xl md:text-5xl font-bold leading-tight mb-4">
+                    <h2 className="font-serif text-3xl md:text-5xl font-bold leading-tight mb-4 !text-white">
                         {t.title}
                     </h2>
                     <p className="text-white/80 text-lg font-light leading-relaxed max-w-xl">{t.text}</p>
