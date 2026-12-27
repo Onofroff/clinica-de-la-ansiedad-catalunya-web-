@@ -73,13 +73,21 @@ const nextConfig: NextConfig = {
             { source: '/deterioro-relacion-pareja-factores', destination: '/es/servicios/terapia-de-pareja', statusCode: 301 },
             // Página local de Canet de Mar / Maresme (estas URLs del WordPress antiguo
             // rankeaban top 3-5 en catalán). Reconducidas a la nueva landing local.
-            { source: '/psicoanalisis-canet-de-mar', destination: '/es/psicologo-maresme', statusCode: 301 },
-            { source: '/psicologia-canet-de-mar', destination: '/es/psicologo-maresme', statusCode: 301 },
-            { source: '/psicologo-maresme', destination: '/es/psicologo-maresme', statusCode: 301 },
-            { source: '/psicologo-maresme/:slug', destination: '/es/psicologo-maresme/:slug', statusCode: 301 },
+            { source: '/psicoanalisis-canet-de-mar', destination: '/es/psicoanalista-maresme', statusCode: 301 },
+            { source: '/psicologia-canet-de-mar', destination: '/es/psicoanalista-maresme', statusCode: 301 },
+            { source: '/psicoanalista-maresme', destination: '/es/psicoanalista-maresme', statusCode: 301 },
+            { source: '/psicoanalista-maresme/:slug', destination: '/es/psicoanalista-maresme/:slug', statusCode: 301 },
+            // 27/12/2026: las páginas locales pasan de /psicologo-… a /psicoanalista-…
+            // (Joan Ramon no es psicólogo). Redirecciones permanentes desde las URL antiguas.
+            { source: '/psicologo-maresme', destination: '/es/psicoanalista-maresme', statusCode: 301 },
+            { source: '/psicologo-maresme/:slug', destination: '/es/psicoanalista-maresme/:slug', statusCode: 301 },
+            { source: '/:locale(es|ca)/psicologo-maresme', destination: '/:locale/psicoanalista-maresme', statusCode: 301 },
+            { source: '/:locale(es|ca)/psicologo-maresme/:slug', destination: '/:locale/psicoanalista-maresme/:slug', statusCode: 301 },
+            { source: '/psicologo-ansiedad-barcelona', destination: '/es/psicoanalista-ansiedad-barcelona', statusCode: 301 },
+            { source: '/:locale(es|ca)/psicologo-ansiedad-barcelona', destination: '/:locale/psicoanalista-ansiedad-barcelona', statusCode: 301 },
             // Artículo del blog antiguo en la raíz (con o sin barra final).
             { source: '/cuales-son-los-sintomas-de-la-ansiedad', destination: '/es/blog/cuales-son-los-sintomas-de-la-ansiedad', statusCode: 301 },
-            { source: '/psicologo-canet-de-mar', destination: '/es/psicologo-maresme', statusCode: 301 },
+            { source: '/psicologo-canet-de-mar', destination: '/es/psicoanalista-maresme', statusCode: 301 },
             { source: '/formacion-academica', destination: '/es/sobre-mi', statusCode: 301 },
             // Artículo del WordPress antiguo que hoy daba 404. No hay equivalente
             // exacto en el blog actual, así que va al listado.

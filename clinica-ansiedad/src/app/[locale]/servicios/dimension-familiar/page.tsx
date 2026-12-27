@@ -254,7 +254,7 @@ export default function DimensionFamiliarPage() {
               <Link href="/servicios/terapia-de-pareja" className="text-navy font-medium hover:text-gold transition-colors underline decoration-gold/30">{t("terapia de pareja", "teràpia de parella")}</Link>.
               {t("Consulta presencial en Canet de Mar (Maresme) y", "Consulta presencial a Canet de Mar (Maresme) i")}{" "}
               <Link href="/terapia-online" className="text-navy font-medium hover:text-gold transition-colors underline decoration-gold/30">{t("terapia online", "teràpia en línia")}</Link>{t(":", ":")}{" "}
-              <Link href="/psicologo-maresme" className="text-navy font-medium hover:text-gold transition-colors underline decoration-gold/30">{t("psicoanalista en el Maresme", "psicoanalista al Maresme")}</Link> {t("para familias de Arenys de Mar, Arenys de Munt, Sant Pol, Calella, Mataró, Pineda, Malgrat y Montgat.", "per a famílies d'Arenys de Mar, Arenys de Munt, Sant Pol, Calella, Mataró, Pineda, Malgrat i Montgat.")}
+              <Link href="/psicoanalista-maresme" className="text-navy font-medium hover:text-gold transition-colors underline decoration-gold/30">{t("psicoanalista en el Maresme", "psicoanalista al Maresme")}</Link> {t("para familias de Arenys de Mar, Arenys de Munt, Sant Pol, Calella, Mataró, Pineda, Malgrat y Montgat.", "per a famílies d'Arenys de Mar, Arenys de Munt, Sant Pol, Calella, Mataró, Pineda, Malgrat i Montgat.")}
               {t("Más sobre la", "Més sobre la")}{" "}
               <Link href="/" className="text-navy font-medium hover:text-gold transition-colors underline decoration-gold/30">{t("Clínica de la Ansiedad", "Clínica de la Ansiedad Catalunya")}</Link>.
             </p>

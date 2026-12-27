@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 
-const PATH = '/psicologo-maresme';
+const PATH = '/psicoanalista-maresme';
 const BASE = 'https://www.clinicadelansiedad.com';
 
 const meta = {
@@ -9,11 +9,11 @@ const meta = {
     description:
       'Consulta de psicoanálisis en Canet de Mar (Maresme) para ansiedad, depresión y crisis de pánico. Presencial y online, en catalán y castellano.',
     keywords: [
-      'psicologo Maresme', 'psicologo Canet de Mar', 'psicoanalista Maresme',
-      'psicoanalista Canet de Mar', 'psicologo Arenys de Mar', 'psicologo Calella',
-      'psicologo Pineda de Mar', 'psicologo Mataró', 'terapia ansiedad Maresme',
-      'psicologo ansiedad Canet de Mar', 'consulta psicologica Maresme',
-      'psicoanalisis Canet de Mar', 'psicologo Sant Pol de Mar',
+      'psicoterapeuta Maresme', 'psicoterapeuta Canet de Mar', 'psicoanalista Maresme',
+      'psicoanalista Canet de Mar', 'psicoterapeuta Arenys de Mar', 'psicoterapeuta Calella',
+      'psicoterapeuta Pineda de Mar', 'psicoterapeuta Mataró', 'terapia ansiedad Maresme',
+      'terapia ansiedad Canet de Mar', 'psicoterapia Maresme',
+      'psicoanalisis Canet de Mar', 'psicoterapeuta Sant Pol de Mar',
     ],
     ogLocale: 'es_ES',
   },
@@ -22,10 +22,10 @@ const meta = {
     description:
       "Consulta de psicoanàlisi a Canet de Mar (Maresme) per a ansietat, depressió i crisis de pànic. Presencial i online, en català i castellà.",
     keywords: [
-      'psicòleg Maresme', 'psicòleg Canet de Mar', 'psicoanalista Maresme',
-      'psicoanalista Canet de Mar', 'psicòleg Arenys de Mar', 'psicòleg Calella',
-      'psicòleg Pineda de Mar', 'psicòleg Mataró', 'teràpia ansietat Maresme',
-      'psicoanàlisi Canet de Mar', 'consulta psicològica Maresme',
+      'psicoterapeuta Maresme', 'psicoterapeuta Canet de Mar', 'psicoanalista Maresme',
+      'psicoanalista Canet de Mar', 'psicoterapeuta Arenys de Mar', 'psicoterapeuta Calella',
+      'psicoterapeuta Pineda de Mar', 'psicoterapeuta Mataró', 'teràpia ansietat Maresme',
+      'psicoanàlisi Canet de Mar', 'psicoteràpia Maresme',
     ],
     ogLocale: 'ca_ES',
   },

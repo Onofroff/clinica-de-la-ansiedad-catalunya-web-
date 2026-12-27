@@ -26,11 +26,11 @@ export async function generateMetadata({ params }: PageProps) {
     return buildMetadata({
         title: t.title,
         description: t.description,
-        path: `/psicologo-maresme/${m.slug}`,
+        path: `/psicoanalista-maresme/${m.slug}`,
         keywords:
             locale === "ca"
-                ? [`psicòleg ${m.name}`, `psicoanalista ${m.name}`, `teràpia ansietat ${m.name}`, "psicoanalista Maresme", "psicoanalista Canet de Mar"]
-                : [`psicólogo ${m.name}`, `psicoanalista ${m.name}`, `terapia ansiedad ${m.name}`, "psicoanalista Maresme", "psicoanalista Canet de Mar"],
+                ? [`psicoterapeuta ${m.name}`, `psicoanalista ${m.name}`, `teràpia ansietat ${m.name}`, "psicoanalista Maresme", "psicoanalista Canet de Mar"]
+                : [`psicoterapeuta ${m.name}`, `psicoanalista ${m.name}`, `terapia ansiedad ${m.name}`, "psicoanalista Maresme", "psicoanalista Canet de Mar"],
         image: `${BASE}/images/clinica-ansiedad-catalunya-espacio.jpeg`,
         imageAlt: locale === "ca" ? "Espai de calma (imatge il·lustrativa)" : "Espacio de calma (imagen ilustrativa)",
         lang: locale,
@@ -107,7 +107,7 @@ export default async function MunicipioPage({ params }: PageProps) {
     const t = ca ? m.ca : m.es;
     const ui = ca ? UI.ca : UI.es;
     const lang = ca ? "ca" : "es";
-    const pageUrl = `${BASE}/${lang}/psicologo-maresme/${m.slug}`;
+    const pageUrl = `${BASE}/${lang}/psicoanalista-maresme/${m.slug}`;
 
     const schema = [
         {
@@ -115,7 +115,7 @@ export default async function MunicipioPage({ params }: PageProps) {
             "@type": "BreadcrumbList",
             itemListElement: [
                 { "@type": "ListItem", position: 1, name: ui.home, item: `${BASE}/${lang}` },
-                { "@type": "ListItem", position: 2, name: ui.back, item: `${BASE}/${lang}/psicologo-maresme` },
+                { "@type": "ListItem", position: 2, name: ui.back, item: `${BASE}/${lang}/psicoanalista-maresme` },
                 { "@type": "ListItem", position: 3, name: m.name, item: pageUrl },
             ],
         },
@@ -161,7 +161,7 @@ export default async function MunicipioPage({ params }: PageProps) {
                         <nav aria-label="breadcrumb" className="mb-6 text-xs text-navy/50 flex flex-wrap items-center gap-1.5">
                             <Link href="/" className="hover:text-navy">{ui.home}</Link>
                             <span>/</span>
-                            <Link href="/psicologo-maresme" className="hover:text-navy">{ui.back}</Link>
+                            <Link href="/psicoanalista-maresme" className="hover:text-navy">{ui.back}</Link>
                             <span>/</span>
                             <span className="text-navy/70">{m.name}</span>
                         </nav>
@@ -305,7 +305,7 @@ export default async function MunicipioPage({ params }: PageProps) {
                             {others.map((o) => (
                                 <li key={o.slug}>
                                     <Link
-                                        href={{ pathname: "/psicologo-maresme/[municipio]", params: { municipio: o.slug } }}
+                                        href={{ pathname: "/psicoanalista-maresme/[municipio]", params: { municipio: o.slug } }}
                                         className="inline-flex rounded-full border border-navy/10 bg-white px-4 py-2 text-sm text-navy/80 hover:border-gold/50 hover:text-navy transition-colors"
                                     >
                                         {o.name}

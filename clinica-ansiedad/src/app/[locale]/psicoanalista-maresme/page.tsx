@@ -320,7 +320,7 @@ export default function PsicologoMaresmePage() {
     "@type": ["MedicalBusiness", "LocalBusiness"],
     name: "Clínica de la Ansiedad Catalunya — Canet de Mar (Maresme)",
     description: t.hero.description,
-    url: `https://www.clinicadelansiedad.com/${locale}/psicologo-maresme`,
+    url: `https://www.clinicadelansiedad.com/${locale}/psicoanalista-maresme`,
     telephone: "+34613916079",
     email: "contacto@clinicadelansiedad.com",
     priceRange: "€€",
@@ -476,7 +476,7 @@ export default function PsicologoMaresmePage() {
                         const page = MUNICIPIOS.find((m) => m.name === town);
                         const chip = "inline-flex items-center gap-1.5 rounded-full border border-white/12 bg-white/[0.06] px-3.5 py-2 text-white/85 text-sm";
                         return page ? (
-                          <Link key={town} href={{ pathname: "/psicologo-maresme/[municipio]", params: { municipio: page.slug } }} className={`${chip} hover:border-gold-light/60 hover:text-white transition-colors`}>
+                          <Link key={town} href={{ pathname: "/psicoanalista-maresme/[municipio]", params: { municipio: page.slug } }} className={`${chip} hover:border-gold-light/60 hover:text-white transition-colors`}>
                             <MapPin className="w-3.5 h-3.5 text-gold-light shrink-0" />
                             {town}
                             <ArrowUpRight className="w-3 h-3 text-gold-light/70" />

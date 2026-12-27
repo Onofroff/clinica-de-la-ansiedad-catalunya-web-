@@ -52,8 +52,8 @@ Psicoanálisis directo: el síntoma (ansiedad, pánico, tristeza) se entiende co
 
 ## Consulta en el Maresme
 
-- [Psicoanalista en el Maresme](${SITE}/es/psicologo-maresme)
-${MUNICIPIOS.map((m) => `- [${m.name}](${SITE}/es/psicologo-maresme/${m.slug}): ${m.es.lead}`).join('\n')}
+- [Psicoanalista en el Maresme](${SITE}/es/psicoanalista-maresme)
+${MUNICIPIOS.map((m) => `- [${m.name}](${SITE}/es/psicoanalista-maresme/${m.slug}): ${m.es.lead}`).join('\n')}
 
 ## Artículos
 

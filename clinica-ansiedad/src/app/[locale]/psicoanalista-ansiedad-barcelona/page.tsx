@@ -14,7 +14,7 @@ import { bookingUrl, whatsappUrl } from '@/lib/constants';
 // en Canet (Rodalies R1). Nunca se insinúa una consulta física en Barcelona.
 
 const SITE = 'https://www.clinicadelansiedad.com';
-const PATH = '/psicologo-ansiedad-barcelona';
+const PATH = '/psicoanalista-ansiedad-barcelona';
 
 const CONTENT = {
     es: {
@@ -196,8 +196,8 @@ export async function generateMetadata({ params }: Props) {
         path: PATH,
         keywords:
             locale === 'ca'
-                ? ["psicòleg ansietat barcelona", "psicòleg en línia ansietat", "teràpia ansietat barcelona", "psicoanalista barcelona en línia", "tractament ansietat barcelona"]
-                : ['psicólogo ansiedad barcelona', 'psicólogo especialista ansiedad barcelona', 'terapia ansiedad barcelona', 'tratamiento ansiedad barcelona', 'psicólogo online ansiedad', 'psicoanalista barcelona online'],
+                ? ["psicoterapeuta ansietat barcelona", "teràpia en línia ansietat", "teràpia ansietat barcelona", "psicoanalista barcelona en línia", "tractament ansietat barcelona"]
+                : ['psicoterapeuta ansiedad barcelona', 'terapia online ansiedad barcelona', 'terapia ansiedad barcelona', 'tratamiento ansiedad barcelona', 'psicoanalista barcelona online'],
         lang: locale,
         catalan: true,
     });
@@ -304,7 +304,7 @@ export default async function PsicologoAnsiedadBarcelonaPage({ params }: Props) 
                                         {o.icon === 'monitor' ? (
                                             <Link href="/terapia-online" className="hover:text-gold transition-colors">{o.title}</Link>
                                         ) : (
-                                            <Link href="/psicologo-maresme" className="hover:text-gold transition-colors">{o.title}</Link>
+                                            <Link href="/psicoanalista-maresme" className="hover:text-gold transition-colors">{o.title}</Link>
                                         )}
                                     </h3>
                                     <p className="text-navy/70 leading-relaxed">{o.text}</p>

@@ -397,9 +397,9 @@ export default function TerapiaOnlinePage() {
               {c.and}
               <LocaleLink href="/ludopatia" className={footLinkClass}>{c.gambling}</LocaleLink>
               {c.related3}
-              <LocaleLink href="/psicologo-maresme" className={footLinkClass}>{c.local}</LocaleLink>
+              <LocaleLink href="/psicoanalista-maresme" className={footLinkClass}>{c.local}</LocaleLink>
               {c.related4}{" "}
-              <LocaleLink href="/psicologo-ansiedad-barcelona" className={footLinkClass}>
+              <LocaleLink href="/psicoanalista-ansiedad-barcelona" className={footLinkClass}>
                 {locale === "ca" ? "Si vius a Barcelona, mira com treballem amb pacients de la ciutat." : "Si vives en Barcelona, mira cómo trabajamos con pacientes de la ciudad."}
               </LocaleLink>
             </p>

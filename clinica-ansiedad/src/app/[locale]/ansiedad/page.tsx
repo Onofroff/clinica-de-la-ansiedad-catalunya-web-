@@ -576,14 +576,14 @@ export default function AnsiedadPage() {
               {c.and}
               <LocaleLink href="/servicios/dimension-familiar" className={footLink}>{c.family}</LocaleLink>
               {c.relatedC}
-              <LocaleLink href="/psicologo-maresme" className={footLink}>{c.officeCanet}</LocaleLink>
+              <LocaleLink href="/psicoanalista-maresme" className={footLink}>{c.officeCanet}</LocaleLink>
               {c.relatedD}
               <LocaleLink href="/terapia-online" className={footLink}>{c.online}</LocaleLink>
               {c.relatedE}
             </p>
             <p className="text-navy/50 text-sm leading-relaxed mt-4">
               {c.related2A}
-              <LocaleLink href="/psicologo-maresme" className={footLink}>{c.localPsa}</LocaleLink>
+              <LocaleLink href="/psicoanalista-maresme" className={footLink}>{c.localPsa}</LocaleLink>
               {c.related2B}
               <LocaleLink href="/" className={footLink}>{c.clinic}</LocaleLink>.
             </p>
@@ -619,7 +619,7 @@ export default function AnsiedadPage() {
                 {c.localA}
                 <strong className="text-navy font-semibold">{c.localStrong}</strong>
                 {c.localB}
-                <LocaleLink href="/psicologo-maresme" className={inlineLink}>{c.localLink}</LocaleLink>
+                <LocaleLink href="/psicoanalista-maresme" className={inlineLink}>{c.localLink}</LocaleLink>
                 {c.localC}
                 <LocaleLink href="/terapia-online" className={inlineLink}>{c.online}</LocaleLink>
                 {c.localD}

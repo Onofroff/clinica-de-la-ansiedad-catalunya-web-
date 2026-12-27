@@ -30,7 +30,7 @@ export async function generateMetadata({
     // como origen de parte de los pacientes.
     // OJO: Joan Ramon es PSICOANALISTA, no psicólogo (título protegido) — ni el
     // title ni el texto visible pueden autodenominarse psicólogo; ese término
-    // solo vive en el slug /psicologo-maresme y en las keywords.
+    // solo vive en el slug /psicoanalista-maresme y en las keywords.
     title: 'Tratamiento de la ansiedad con psicoanalista, presencial y online',
     description: 'Tratamiento de la ansiedad de raíz con un psicoanalista especialista. Consulta presencial en Canet de Mar (Maresme) y terapia online para toda España.',
     path: '/ansiedad',

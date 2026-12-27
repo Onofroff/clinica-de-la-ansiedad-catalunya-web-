@@ -59,7 +59,7 @@ export default function ZonasSection() {
                         </div>
 
                         <Link
-                            href={"/psicologo-maresme" as any}
+                            href={"/psicoanalista-maresme" as any}
                             className="inline-flex items-center gap-2 bg-navy text-white font-bold px-7 py-4 rounded-full text-xs uppercase tracking-widest hover:bg-navy/90 transition-colors"
                         >
                             {t("cta")}

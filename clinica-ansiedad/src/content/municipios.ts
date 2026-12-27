@@ -1,4 +1,4 @@
-// Páginas locales del Maresme: /psicologo-maresme/<slug>.
+// Páginas locales del Maresme: /psicoanalista-maresme/<slug>.
 // Solo municipios desde los que venir a la consulta de Canet de Mar es cómodo.
 // Cada página debe tener contenido propio (trayecto, situación práctica, preguntas):
 // páginas que solo cambian el nombre del pueblo las penaliza Google.

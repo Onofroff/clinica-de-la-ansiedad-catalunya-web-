@@ -64,7 +64,7 @@ export default async function ServiciosPage({ params }: { params: Promise<{ loca
                                 ? ": un programa presencial de prevenció i entrenament d'eines per a equips, en grups reduïts. Consulta presencial a Canet de Mar (Maresme) i "
                                 : ": un programa presencial de prevención y entrenamiento de herramientas para equipos, en grupos reducidos. Consulta presencial en Canet de Mar (Maresme) y "}
                             <Link href="/terapia-online" className="text-navy font-medium hover:text-gold transition-colors underline decoration-gold/30">{ca ? "teràpia en línia" : "terapia online"}</Link>:{" "}
-                            <Link href="/psicologo-maresme" className="text-navy font-medium hover:text-gold transition-colors underline decoration-gold/30">{ca ? "psicoanalista al Maresme" : "psicoanalista en el Maresme"}</Link>.
+                            <Link href="/psicoanalista-maresme" className="text-navy font-medium hover:text-gold transition-colors underline decoration-gold/30">{ca ? "psicoanalista al Maresme" : "psicoanalista en el Maresme"}</Link>.
                             {ca ? " Més sobre la " : " Más sobre la "}
                             <Link href="/" className="text-navy font-medium hover:text-gold transition-colors underline decoration-gold/30">Clínica de la Ansiedad Catalunya</Link>.
                         </p>

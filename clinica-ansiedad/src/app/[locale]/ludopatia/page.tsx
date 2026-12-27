@@ -319,7 +319,7 @@ export default function LudopatiaPage() {
             </p>
             <p className="text-navy/50 text-sm leading-relaxed mt-4">
               {t("Consulta presencial en Canet de Mar (Maresme) y terapia online para toda Catalunya, con", "Consulta presencial a Canet de Mar (Maresme) i teràpia en línia per a tot Catalunya, amb")}{" "}
-              <Link href="/psicologo-maresme" className="text-navy font-medium hover:text-gold transition-colors underline decoration-gold/30">{t("psicoanalista en el Maresme", "psicoanalista al Maresme")}</Link> {t("en la", "a la")}{" "}
+              <Link href="/psicoanalista-maresme" className="text-navy font-medium hover:text-gold transition-colors underline decoration-gold/30">{t("psicoanalista en el Maresme", "psicoanalista al Maresme")}</Link> {t("en la", "a la")}{" "}
               <Link href="/" className="text-navy font-medium hover:text-gold transition-colors underline decoration-gold/30">{t("Clínica de la Ansiedad", "Clínica de la Ansiedad Catalunya")}</Link>.
             </p>
           </div>

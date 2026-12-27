@@ -23,8 +23,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
         { path: '/enfoque', freq: 'monthly', priority: 0.85 },
         { path: '/terapia-online', freq: 'monthly', priority: 0.9 },
         { path: '/taller-gestion-estres-empresas', freq: 'monthly', priority: 0.9 },
-        { path: '/psicologo-maresme', freq: 'monthly', priority: 0.9 },
-        { path: '/psicologo-ansiedad-barcelona', freq: 'monthly', priority: 0.9 },
+        { path: '/psicoanalista-maresme', freq: 'monthly', priority: 0.9 },
+        { path: '/psicoanalista-ansiedad-barcelona', freq: 'monthly', priority: 0.9 },
         { path: '/servicios/terapia-individual', freq: 'monthly', priority: 0.85 },
         { path: '/servicios/terapia-de-pareja', freq: 'monthly', priority: 0.75 },
         { path: '/servicios/dimension-familiar', freq: 'monthly', priority: 0.7 },
@@ -39,7 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Las demás /ca/... canonizan a /es (ver buildMetadata) y no deben ir aquí.
     const CATALAN_PAGES = new Set([
         '', '/ansiedad', '/servicios', '/crisis-de-panico', '/depresion', '/celos', '/ludopatia',
-        '/enfoque', '/terapia-online', '/taller-gestion-estres-empresas', '/psicologo-maresme', '/psicologo-ansiedad-barcelona',
+        '/enfoque', '/terapia-online', '/taller-gestion-estres-empresas', '/psicoanalista-maresme', '/psicoanalista-ansiedad-barcelona',
         '/servicios/terapia-individual', '/servicios/terapia-de-pareja', '/servicios/dimension-familiar',
         '/sobre-mi', '/blog', '/politica-de-cookies', '/privacidad', '/aviso-legal',
     ]);
@@ -65,7 +65,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Páginas locales del Maresme, en castellano y catalán
     const municipioPages = LOCALES.flatMap((locale) =>
         MUNICIPIOS.map((m) => ({
-            path: `/${locale}/psicologo-maresme/${m.slug}`,
+            path: `/${locale}/psicoanalista-maresme/${m.slug}`,
             freq: 'monthly',
             priority: locale === 'es' ? 0.8 : 0.7,
         }))

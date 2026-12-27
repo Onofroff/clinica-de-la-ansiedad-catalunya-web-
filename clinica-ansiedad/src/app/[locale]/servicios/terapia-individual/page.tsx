@@ -307,7 +307,7 @@ export default function TerapiaIndividualPage() {
               <Link href="/servicios/dimension-familiar" className="text-navy font-medium hover:text-gold transition-colors underline decoration-gold/30">{t("terapia familiar", "teràpia familiar")}</Link>.
               {t("Consulta presencial en Canet de Mar (Maresme) y", "Consulta presencial a Canet de Mar (Maresme) i")}{" "}
               <Link href="/terapia-online" className="text-navy font-medium hover:text-gold transition-colors underline decoration-gold/30">{t("terapia online", "teràpia en línia")}</Link>{t(":", ":")}{" "}
-              <Link href="/psicologo-maresme" className="text-navy font-medium hover:text-gold transition-colors underline decoration-gold/30">{t("psicoanalista en el Maresme", "psicoanalista al Maresme")}</Link> {t("para pacientes de toda Catalunya y España.", "per a pacients de tot Catalunya i Espanya.")}
+              <Link href="/psicoanalista-maresme" className="text-navy font-medium hover:text-gold transition-colors underline decoration-gold/30">{t("psicoanalista en el Maresme", "psicoanalista al Maresme")}</Link> {t("para pacientes de toda Catalunya y España.", "per a pacients de tot Catalunya i Espanya.")}
               {t("Para organizaciones ofrecemos además un", "Per a organitzacions oferim, a més, un")}{" "}
               <Link href="/taller-gestion-estres-empresas" className="text-navy font-medium hover:text-gold transition-colors underline decoration-gold/30">{t("taller de gestión del estrés y la ansiedad para empresas", "taller de gestió de l'estrès i l'ansietat per a empreses")}</Link>.
               {t("Más sobre la", "Més sobre la")}{" "}
