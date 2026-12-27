@@ -24,11 +24,11 @@ export async function generateMetadata({
     });
   }
   return buildMetadata({
-    title: 'Terapia online para la ansiedad con psicoanalista, por videollamada',
-    description: 'Terapia online para la ansiedad y el pánico desde Madrid, Barcelona, Valencia o cualquier ciudad de España. Psicoanalista con 30 años de experiencia. En castellano y catalán.',
+    title: 'Terapia online para la ansiedad · Entrevista gratuita 15 min',
+    description: 'Terapia online para la ansiedad y el pánico, estés donde estés. Psicoanalista con más de 30 años de consulta, en castellano y catalán. Empieza con 15 minutos gratis.',
     path: '/terapia-online',
     keywords: [
-      'terapia online ansiedad', 'psicólogo online ansiedad', 'psicólogo online especialista en ansiedad', 'terapia de ansiedad online', 'psicoanalista online',
+      'terapia online ansiedad', 'terapia de ansiedad online', 'psicoanalista online',
       'terapia ansiedad videollamada', 'ansiedad generalizada', 'crisis de pánico',
       'depresión online', 'psicoanalista online España', 'terapia online Catalunya',
       'terapia online Barcelona', 'terapia online Girona', 'terapia online Lleida',

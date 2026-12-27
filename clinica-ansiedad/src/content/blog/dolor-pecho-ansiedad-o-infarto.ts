@@ -3,9 +3,9 @@ import type { LocalPost } from './types';
 const post: LocalPost = {
     slug: 'dolor-pecho-ansiedad-o-infarto',
     title: 'Dolor en el pecho por ansiedad: cómo distinguirlo de un infarto',
-    seoTitle: 'Dolor en el pecho por ansiedad o infarto: cómo distinguirlo',
+    seoTitle: '¿Dolor de pecho por ansiedad o infarto? Cómo saberlo',
     description:
-        '¿Presión en el pecho, palpitaciones y miedo a un infarto? Qué señales apuntan a ansiedad, cuáles exigen llamar al 112 y por qué vuelve el dolor. Por un psicoanalista con más de 30 años de experiencia.',
+        'Presión en el pecho, palpitaciones, miedo a que sea el corazón. Las señales que apuntan a ansiedad, cuándo hay que llamar ya al 112 y por qué el dolor vuelve.',
     keywords: [
         'dolor en el pecho por ansiedad',
         'ansiedad o infarto',

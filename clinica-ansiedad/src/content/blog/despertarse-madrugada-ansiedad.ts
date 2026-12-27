@@ -3,9 +3,9 @@ import type { LocalPost } from './types';
 const post: LocalPost = {
     slug: 'despertarse-madrugada-ansiedad',
     title: 'Despertarse de madrugada con ansiedad: por qué pasa y qué hacer',
-    seoTitle: 'Despertarse de madrugada con ansiedad: qué hacer',
+    seoTitle: 'Me despierto a las 4 con ansiedad: por qué y qué hacer',
     description:
-        '¿Te despiertas a las 3 o las 4 con el corazón acelerado y la cabeza a mil? Por qué la ansiedad aparece de madrugada, qué hacer en ese momento y cuándo pedir ayuda.',
+        '¿Te despiertas a las 3 o las 4 con el corazón acelerado y la cabeza a mil? Por qué pasa, qué hacer en ese momento y cuándo conviene pedir ayuda.',
     keywords: [
         'despertarse de madrugada con ansiedad',
         'ansiedad nocturna',

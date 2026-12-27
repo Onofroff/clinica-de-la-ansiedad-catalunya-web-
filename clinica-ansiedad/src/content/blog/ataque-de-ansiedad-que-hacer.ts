@@ -4,9 +4,9 @@ const post: LocalPost = {
     editorialRef: '#10',
     slug: 'ataque-de-ansiedad-que-hacer',
     title: 'Ataque de ansiedad: qué hacer en el momento y por qué aparece',
-    seoTitle: 'Ataque de ansiedad: qué hacer, cuánto dura y por qué da',
+    seoTitle: 'Ataque de ansiedad: qué hacer ahora, en 6 pasos',
     description:
-        '¿Te está dando un ataque de ansiedad? Qué hacer en 6 pasos, cuánto dura, sus síntomas (palpitaciones, náuseas, hormigueo) y cuándo llamar al 112.',
+        '¿Te está dando un ataque de ansiedad? Qué hacer ahora mismo en 6 pasos, cuánto suele durar, de dónde viene y cuándo hay que llamar al 112.',
     keywords: [
         'ataque de ansiedad',
         'qué hacer en un ataque de ansiedad',
