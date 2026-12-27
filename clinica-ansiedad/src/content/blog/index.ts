@@ -29,6 +29,10 @@ import dependenciaEmocional from './dependencia-emocional';
 import comoSuperarUnaRuptura from './como-superar-una-ruptura';
 import porQueTeAtraeQuienNoEstaDisponible from './por-que-te-atrae-quien-no-esta-disponible';
 import discutirSiemprePorLoMismo from './discutir-siempre-por-lo-mismo';
+import palpitacionesPorAnsiedad from './palpitaciones-por-ansiedad';
+import nudoEnLaGargantaAnsiedad from './nudo-en-la-garganta-ansiedad';
+import hormigueoManosAnsiedad from './hormigueo-manos-ansiedad';
+import ansiedadEnLaPareja from './ansiedad-en-la-pareja';
 
 // Para añadir un artículo: crear su archivo en esta carpeta e importarlo aquí.
 // Publicación programada: un artículo con `date` futura no aparece en la web
@@ -67,6 +71,11 @@ const ALL_POSTS: LocalPost[] = [
     comoSuperarUnaRuptura,
     porQueTeAtraeQuienNoEstaDisponible,
     discutirSiemprePorLoMismo,
+    // Serie de síntomas y pareja (27/12/2026): dos por semana, se publican solos en su fecha
+    palpitacionesPorAnsiedad,
+    nudoEnLaGargantaAnsiedad,
+    hormigueoManosAnsiedad,
+    ansiedadEnLaPareja,
 ];
 
 function todayInMadrid(): string {
