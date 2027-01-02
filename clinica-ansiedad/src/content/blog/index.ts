@@ -33,6 +33,9 @@ import palpitacionesPorAnsiedad from './palpitaciones-por-ansiedad';
 import nudoEnLaGargantaAnsiedad from './nudo-en-la-garganta-ansiedad';
 import hormigueoManosAnsiedad from './hormigueo-manos-ansiedad';
 import ansiedadEnLaPareja from './ansiedad-en-la-pareja';
+import faltaDeAirePorAnsiedad from './falta-de-aire-por-ansiedad';
+import ansiedadAlConducir from './ansiedad-al-conducir';
+import nudoEnElEstomagoAnsiedad from './nudo-en-el-estomago-ansiedad';
 
 // Para añadir un artículo: crear su archivo en esta carpeta e importarlo aquí.
 // Publicación programada: un artículo con `date` futura no aparece en la web
@@ -76,6 +79,9 @@ const ALL_POSTS: LocalPost[] = [
     nudoEnLaGargantaAnsiedad,
     hormigueoManosAnsiedad,
     ansiedadEnLaPareja,
+    faltaDeAirePorAnsiedad,
+    ansiedadAlConducir,
+    nudoEnElEstomagoAnsiedad,
 ];
 
 function todayInMadrid(): string {
